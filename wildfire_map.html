@@ -1,0 +1,2052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Current Wildland Fire Incidents</title>
+</head>
+<body>
+
+
+<!-- Load require.js. Delete this if your page already loads require.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js" crossorigin="anonymous"></script>
+
+<script type="application/vnd.jupyter.widget-state+json">
+{
+  "version_major": 2,
+  "version_minor": 0,
+  "state": {
+    "057f04faca12463e84728df116085d1b": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "1.2.0",
+      "state": {
+        "height": "100%",
+        "width": "100%"
+      }
+    },
+    "ece3cdc2cc814ef58fa8cb03eeaedb4d": {
+      "model_name": "ArcGISMapIPyWidgetModel",
+      "model_module": "arcgis-map-ipywidget",
+      "model_module_version": "2.3.1",
+      "state": {
+        "_add_this_graphic": {},
+        "_add_this_notype_layer": {},
+        "_auth_mode": "anonymous",
+        "_basemap": "default",
+        "_center": {},
+        "_center_long_lat": [],
+        "_dom_classes": [],
+        "_draw_these_graphics_on_widget_load": [],
+        "_draw_these_notype_layers_on_widget_load": [
+          {
+            "type": "FeatureLayer",
+            "url": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Current/FeatureServer/0",
+            "options": {
+              "renderer": {
+                "authoringInfo": {
+                  "visualVariables": [
+                    {
+                      "type": "sizeInfo",
+                      "minSliderValue": 0.1,
+                      "maxSliderValue": 25000
+                    }
+                  ],
+                  "colorRamp": {
+                    "type": "multipart",
+                    "colorRamps": [
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          204,
+                          240,
+                          252,
+                          255
+                        ],
+                        "toColor": [
+                          204,
+                          240,
+                          252,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          179,
+                          250,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          179,
+                          250,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          252,
+                          179,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          252,
+                          179,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          201,
+                          197,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          201,
+                          197,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          179,
+                          252,
+                          213,
+                          255
+                        ],
+                        "toColor": [
+                          179,
+                          252,
+                          213,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          192,
+                          194,
+                          252,
+                          255
+                        ],
+                        "toColor": [
+                          192,
+                          194,
+                          252,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          212,
+                          250,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          212,
+                          250,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          240,
+                          210,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          240,
+                          210,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          204,
+                          252,
+                          182,
+                          255
+                        ],
+                        "toColor": [
+                          204,
+                          252,
+                          182,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          182,
+                          252,
+                          249,
+                          255
+                        ],
+                        "toColor": [
+                          182,
+                          252,
+                          249,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          227,
+                          252,
+                          207,
+                          255
+                        ],
+                        "toColor": [
+                          227,
+                          252,
+                          207,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          212,
+                          216,
+                          252,
+                          255
+                        ],
+                        "toColor": [
+                          212,
+                          216,
+                          252,
+                          255
+                        ]
+                      },
+                      {
+                        "type": "algorithmic",
+                        "algorithm": "esriCIELabAlgorithm",
+                        "fromColor": [
+                          252,
+                          182,
+                          210,
+                          255
+                        ],
+                        "toColor": [
+                          252,
+                          182,
+                          210,
+                          255
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "type": "uniqueValue",
+                "valueExpression": "var typeCat = $feature.IncidentTypeCategory\nvar inCpx = $feature.IsCpxChild\n\nIIf(inCpx == 1, \n    \"Wildfire in Complex\", \n    when(\n        typeCat == \"WF\", \"Wildfire\",\n        typeCat == \"RX\", \"Prescribed Fire\",\n        \"Incident Complex\"\n    )\n)",
+                "valueExpressionTitle": "Incident Category",
+                "uniqueValueInfos": [
+                  {
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        255,
+                        0,
+                        0,
+                        255
+                      ],
+                      "size": 6,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          64
+                        ],
+                        "width": 0.75
+                      }
+                    },
+                    "value": "Wildfire",
+                    "label": "Wildfire"
+                  },
+                  {
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        255,
+                        0,
+                        0,
+                        255
+                      ],
+                      "size": 6,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "color": [
+                          169,
+                          0,
+                          230,
+                          255
+                        ],
+                        "width": 2.5
+                      }
+                    },
+                    "value": "Wildfire in Complex",
+                    "label": "Wildfire in Complex"
+                  },
+                  {
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        255,
+                        170,
+                        0,
+                        255
+                      ],
+                      "size": 6,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          64
+                        ],
+                        "width": 0.75
+                      }
+                    },
+                    "value": "Prescribed Fire",
+                    "label": "Prescribed Fire"
+                  },
+                  {
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        169,
+                        0,
+                        230,
+                        255
+                      ],
+                      "size": 6,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          64
+                        ],
+                        "width": 0.75
+                      }
+                    },
+                    "value": "Incident Complex",
+                    "label": "Incident Complex"
+                  }
+                ],
+                "fieldDelimiter": ",",
+                "visualVariables": [
+                  {
+                    "type": "sizeInfo",
+                    "field": "IncidentSize",
+                    "minSize": 6,
+                    "maxSize": 18,
+                    "minDataValue": 1,
+                    "maxDataValue": 10000,
+                    "axis": "height",
+                    "legendOptions": {
+                      "title": "",
+                      "showLegend": true
+                    }
+                  }
+                ]
+              }
+            },
+            "_hashFromPython": "806423992"
+          }
+        ],
+        "_extent": {
+          "xmin": -180,
+          "ymin": -90,
+          "xmax": 180,
+          "ymax": 90
+        },
+        "_gallery_basemaps": {
+          "default": {
+            "baseMapLayers": [
+              {
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "resourceInfo": {
+                  "currentVersion": 10.3,
+                  "mapName": "Layers",
+                  "supportsDynamicLayers": false,
+                  "layers": [
+                    {
+                      "id": 0,
+                      "name": "Citations",
+                      "parentLayerId": -1,
+                      "defaultVisibility": false,
+                      "subLayerIds": null,
+                      "minScale": 0,
+                      "maxScale": 0
+                    }
+                  ],
+                  "tables": [],
+                  "spatialReference": {
+                    "wkid": 102100,
+                    "latestWkid": 3857
+                  },
+                  "singleFusedMapCache": true,
+                  "tileInfo": {
+                    "rows": 256,
+                    "cols": 256,
+                    "dpi": 96,
+                    "format": "JPEG",
+                    "compressionQuality": 90,
+                    "origin": {
+                      "x": -20037508.342787,
+                      "y": 20037508.342787
+                    },
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    },
+                    "lods": [
+                      {
+                        "level": 0,
+                        "resolution": 156543.03392800014,
+                        "scale": 591657527.591555
+                      },
+                      {
+                        "level": 1,
+                        "resolution": 78271.51696399994,
+                        "scale": 295828763.795777
+                      },
+                      {
+                        "level": 2,
+                        "resolution": 39135.75848200009,
+                        "scale": 147914381.897889
+                      },
+                      {
+                        "level": 3,
+                        "resolution": 19567.87924099992,
+                        "scale": 73957190.948944
+                      },
+                      {
+                        "level": 4,
+                        "resolution": 9783.93962049996,
+                        "scale": 36978595.474472
+                      },
+                      {
+                        "level": 5,
+                        "resolution": 4891.96981024998,
+                        "scale": 18489297.737236
+                      },
+                      {
+                        "level": 6,
+                        "resolution": 2445.98490512499,
+                        "scale": 9244648.868618
+                      },
+                      {
+                        "level": 7,
+                        "resolution": 1222.992452562495,
+                        "scale": 4622324.434309
+                      },
+                      {
+                        "level": 8,
+                        "resolution": 611.4962262813797,
+                        "scale": 2311162.217155
+                      },
+                      {
+                        "level": 9,
+                        "resolution": 305.74811314055756,
+                        "scale": 1155581.108577
+                      },
+                      {
+                        "level": 10,
+                        "resolution": 152.87405657041106,
+                        "scale": 577790.554289
+                      },
+                      {
+                        "level": 11,
+                        "resolution": 76.43702828507324,
+                        "scale": 288895.277144
+                      },
+                      {
+                        "level": 12,
+                        "resolution": 38.21851414253662,
+                        "scale": 144447.638572
+                      },
+                      {
+                        "level": 13,
+                        "resolution": 19.10925707126831,
+                        "scale": 72223.819286
+                      },
+                      {
+                        "level": 14,
+                        "resolution": 9.554628535634155,
+                        "scale": 36111.909643
+                      },
+                      {
+                        "level": 15,
+                        "resolution": 4.77731426794937,
+                        "scale": 18055.954822
+                      },
+                      {
+                        "level": 16,
+                        "resolution": 2.388657133974685,
+                        "scale": 9027.977411
+                      },
+                      {
+                        "level": 17,
+                        "resolution": 1.1943285668550503,
+                        "scale": 4513.988705
+                      },
+                      {
+                        "level": 18,
+                        "resolution": 0.5971642835598172,
+                        "scale": 2256.994353
+                      },
+                      {
+                        "level": 19,
+                        "resolution": 0.29858214164761665,
+                        "scale": 1128.497176
+                      },
+                      {
+                        "level": 20,
+                        "resolution": 0.14929107082380833,
+                        "scale": 564.248588
+                      },
+                      {
+                        "level": 21,
+                        "resolution": 0.07464553541190416,
+                        "scale": 282.124294
+                      },
+                      {
+                        "level": 22,
+                        "resolution": 0.03732276770595208,
+                        "scale": 141.062147
+                      },
+                      {
+                        "level": 23,
+                        "resolution": 0.01866138385297604,
+                        "scale": 70.5310735
+                      }
+                    ]
+                  },
+                  "initialExtent": {
+                    "xmin": -28848255.049479112,
+                    "ymin": -2077452.082122866,
+                    "xmax": 28848255.049479112,
+                    "ymax": 16430757.376790084,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "fullExtent": {
+                    "xmin": -20037507.067161843,
+                    "ymin": -19971868.880408604,
+                    "xmax": 20037507.067161843,
+                    "ymax": 19971868.88040863,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "minScale": 591657527.591555,
+                  "maxScale": 70.5310735,
+                  "units": "esriMeters",
+                  "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+                  "capabilities": "Map,Tilemap,Query,Data",
+                  "supportedQueryFormats": "JSON, AMF",
+                  "exportTilesAllowed": false,
+                  "maxRecordCount": 100,
+                  "maxImageHeight": 4096,
+                  "maxImageWidth": 4096,
+                  "supportedExtensions": "KmlServer"
+                }
+              }
+            ],
+            "title": "Topographic"
+          }
+        },
+        "_image_overlays_to_remove": [],
+        "_layers_to_remove": [],
+        "_link_writeonly_extent": {},
+        "_overlay_these_images_on_widget_load": [],
+        "_overlay_this_image": {},
+        "_portal_sharing_rest_url": "https://www.arcgis.com/sharing/rest/",
+        "_portal_url": "https://www.arcgis.com",
+        "_readonly_center": {},
+        "_readonly_extent": {},
+        "_readonly_webmap_from_js": {},
+        "_time_info": {},
+        "_trigger_interactive_draw_mode_for": {},
+        "_trigger_new_jlab_window_with_args": {},
+        "_trigger_screenshot_with_args": {},
+        "_username": "None",
+        "_uuid": "34beda50-6821-45a7-953d-e7cc2f57c7f0",
+        "_webmap": {},
+        "_webscene": {},
+        "layout": "IPY_MODEL_057f04faca12463e84728df116085d1b"
+      }
+    },
+    "f33ab0b61c1645f28429c79e00e26ede": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "1.2.0",
+      "state": {
+        "height": "400px",
+        "width": "100%"
+      }
+    },
+    "1fca76b918824400904c0cd8b14fe7e8": {
+      "model_name": "ArcGISMapIPyWidgetModel",
+      "model_module": "arcgis-map-ipywidget",
+      "model_module_version": "2.3.1",
+      "state": {
+        "_add_this_graphic": {},
+        "_add_this_notype_layer": {},
+        "_auth_mode": "anonymous",
+        "_basemap": "default",
+        "_center": {},
+        "_center_long_lat": [],
+        "_dom_classes": [],
+        "_draw_these_graphics_on_widget_load": [],
+        "_draw_these_notype_layers_on_widget_load": [],
+        "_extent": {},
+        "_gallery_basemaps": {
+          "default": {
+            "baseMapLayers": [
+              {
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "resourceInfo": {
+                  "currentVersion": 10.3,
+                  "mapName": "Layers",
+                  "supportsDynamicLayers": false,
+                  "layers": [
+                    {
+                      "id": 0,
+                      "name": "Citations",
+                      "parentLayerId": -1,
+                      "defaultVisibility": false,
+                      "subLayerIds": null,
+                      "minScale": 0,
+                      "maxScale": 0
+                    }
+                  ],
+                  "tables": [],
+                  "spatialReference": {
+                    "wkid": 102100,
+                    "latestWkid": 3857
+                  },
+                  "singleFusedMapCache": true,
+                  "tileInfo": {
+                    "rows": 256,
+                    "cols": 256,
+                    "dpi": 96,
+                    "format": "JPEG",
+                    "compressionQuality": 90,
+                    "origin": {
+                      "x": -20037508.342787,
+                      "y": 20037508.342787
+                    },
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    },
+                    "lods": [
+                      {
+                        "level": 0,
+                        "resolution": 156543.03392800014,
+                        "scale": 591657527.591555
+                      },
+                      {
+                        "level": 1,
+                        "resolution": 78271.51696399994,
+                        "scale": 295828763.795777
+                      },
+                      {
+                        "level": 2,
+                        "resolution": 39135.75848200009,
+                        "scale": 147914381.897889
+                      },
+                      {
+                        "level": 3,
+                        "resolution": 19567.87924099992,
+                        "scale": 73957190.948944
+                      },
+                      {
+                        "level": 4,
+                        "resolution": 9783.93962049996,
+                        "scale": 36978595.474472
+                      },
+                      {
+                        "level": 5,
+                        "resolution": 4891.96981024998,
+                        "scale": 18489297.737236
+                      },
+                      {
+                        "level": 6,
+                        "resolution": 2445.98490512499,
+                        "scale": 9244648.868618
+                      },
+                      {
+                        "level": 7,
+                        "resolution": 1222.992452562495,
+                        "scale": 4622324.434309
+                      },
+                      {
+                        "level": 8,
+                        "resolution": 611.4962262813797,
+                        "scale": 2311162.217155
+                      },
+                      {
+                        "level": 9,
+                        "resolution": 305.74811314055756,
+                        "scale": 1155581.108577
+                      },
+                      {
+                        "level": 10,
+                        "resolution": 152.87405657041106,
+                        "scale": 577790.554289
+                      },
+                      {
+                        "level": 11,
+                        "resolution": 76.43702828507324,
+                        "scale": 288895.277144
+                      },
+                      {
+                        "level": 12,
+                        "resolution": 38.21851414253662,
+                        "scale": 144447.638572
+                      },
+                      {
+                        "level": 13,
+                        "resolution": 19.10925707126831,
+                        "scale": 72223.819286
+                      },
+                      {
+                        "level": 14,
+                        "resolution": 9.554628535634155,
+                        "scale": 36111.909643
+                      },
+                      {
+                        "level": 15,
+                        "resolution": 4.77731426794937,
+                        "scale": 18055.954822
+                      },
+                      {
+                        "level": 16,
+                        "resolution": 2.388657133974685,
+                        "scale": 9027.977411
+                      },
+                      {
+                        "level": 17,
+                        "resolution": 1.1943285668550503,
+                        "scale": 4513.988705
+                      },
+                      {
+                        "level": 18,
+                        "resolution": 0.5971642835598172,
+                        "scale": 2256.994353
+                      },
+                      {
+                        "level": 19,
+                        "resolution": 0.29858214164761665,
+                        "scale": 1128.497176
+                      },
+                      {
+                        "level": 20,
+                        "resolution": 0.14929107082380833,
+                        "scale": 564.248588
+                      },
+                      {
+                        "level": 21,
+                        "resolution": 0.07464553541190416,
+                        "scale": 282.124294
+                      },
+                      {
+                        "level": 22,
+                        "resolution": 0.03732276770595208,
+                        "scale": 141.062147
+                      },
+                      {
+                        "level": 23,
+                        "resolution": 0.01866138385297604,
+                        "scale": 70.5310735
+                      }
+                    ]
+                  },
+                  "initialExtent": {
+                    "xmin": -28848255.049479112,
+                    "ymin": -2077452.082122866,
+                    "xmax": 28848255.049479112,
+                    "ymax": 16430757.376790084,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "fullExtent": {
+                    "xmin": -20037507.067161843,
+                    "ymin": -19971868.880408604,
+                    "xmax": 20037507.067161843,
+                    "ymax": 19971868.88040863,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "minScale": 591657527.591555,
+                  "maxScale": 70.5310735,
+                  "units": "esriMeters",
+                  "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+                  "capabilities": "Map,Tilemap,Query,Data",
+                  "supportedQueryFormats": "JSON, AMF",
+                  "exportTilesAllowed": false,
+                  "maxRecordCount": 100,
+                  "maxImageHeight": 4096,
+                  "maxImageWidth": 4096,
+                  "supportedExtensions": "KmlServer"
+                }
+              }
+            ],
+            "title": "Topographic"
+          }
+        },
+        "_image_overlays_to_remove": [],
+        "_layers_to_remove": [],
+        "_link_writeonly_extent": {},
+        "_overlay_these_images_on_widget_load": [],
+        "_overlay_this_image": {},
+        "_portal_sharing_rest_url": "https://www.arcgis.com/sharing/rest/",
+        "_portal_url": "https://www.arcgis.com",
+        "_readonly_center": {},
+        "_readonly_extent": {},
+        "_readonly_webmap_from_js": {},
+        "_time_info": {},
+        "_trigger_interactive_draw_mode_for": {},
+        "_trigger_new_jlab_window_with_args": {},
+        "_trigger_screenshot_with_args": {},
+        "_username": "None",
+        "_uuid": "a2182754-2cb2-4bd7-bece-3b4c99c755db",
+        "_webmap": {
+          "operationalLayers": [
+            {
+              "title": "Incidents",
+              "opacity": 1,
+              "visibility": true,
+              "id": "806423992",
+              "layerDefinition": {
+                "definitionExpression": null,
+                "drawingInfo": {
+                  "renderer": {
+                    "authoringInfo": {
+                      "visualVariables": [
+                        {
+                          "type": "sizeInfo",
+                          "minSliderValue": 0.1,
+                          "maxSliderValue": 25000
+                        }
+                      ],
+                      "colorRamp": {
+                        "type": "multipart",
+                        "colorRamps": [
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              204,
+                              240,
+                              252,
+                              255
+                            ],
+                            "toColor": [
+                              204,
+                              240,
+                              252,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              179,
+                              250,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              179,
+                              250,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              252,
+                              179,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              252,
+                              179,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              201,
+                              197,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              201,
+                              197,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              179,
+                              252,
+                              213,
+                              255
+                            ],
+                            "toColor": [
+                              179,
+                              252,
+                              213,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              192,
+                              194,
+                              252,
+                              255
+                            ],
+                            "toColor": [
+                              192,
+                              194,
+                              252,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              212,
+                              250,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              212,
+                              250,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              240,
+                              210,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              240,
+                              210,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              204,
+                              252,
+                              182,
+                              255
+                            ],
+                            "toColor": [
+                              204,
+                              252,
+                              182,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              182,
+                              252,
+                              249,
+                              255
+                            ],
+                            "toColor": [
+                              182,
+                              252,
+                              249,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              227,
+                              252,
+                              207,
+                              255
+                            ],
+                            "toColor": [
+                              227,
+                              252,
+                              207,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              212,
+                              216,
+                              252,
+                              255
+                            ],
+                            "toColor": [
+                              212,
+                              216,
+                              252,
+                              255
+                            ]
+                          },
+                          {
+                            "type": "algorithmic",
+                            "algorithm": "esriCIELabAlgorithm",
+                            "fromColor": [
+                              252,
+                              182,
+                              210,
+                              255
+                            ],
+                            "toColor": [
+                              252,
+                              182,
+                              210,
+                              255
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "type": "uniqueValue",
+                    "valueExpression": "var typeCat = $feature.IncidentTypeCategory\nvar inCpx = $feature.IsCpxChild\n\nIIf(inCpx == 1, \n    \"Wildfire in Complex\", \n    when(\n        typeCat == \"WF\", \"Wildfire\",\n        typeCat == \"RX\", \"Prescribed Fire\",\n        \"Incident Complex\"\n    )\n)",
+                    "valueExpressionTitle": "Incident Category",
+                    "uniqueValueInfos": [
+                      {
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            255,
+                            0,
+                            0,
+                            255
+                          ],
+                          "size": 6,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              64
+                            ],
+                            "width": 0.75
+                          }
+                        },
+                        "value": "Wildfire",
+                        "label": "Wildfire"
+                      },
+                      {
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            255,
+                            0,
+                            0,
+                            255
+                          ],
+                          "size": 6,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "color": [
+                              169,
+                              0,
+                              230,
+                              255
+                            ],
+                            "width": 2.5
+                          }
+                        },
+                        "value": "Wildfire in Complex",
+                        "label": "Wildfire in Complex"
+                      },
+                      {
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            255,
+                            170,
+                            0,
+                            255
+                          ],
+                          "size": 6,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              64
+                            ],
+                            "width": 0.75
+                          }
+                        },
+                        "value": "Prescribed Fire",
+                        "label": "Prescribed Fire"
+                      },
+                      {
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            169,
+                            0,
+                            230,
+                            255
+                          ],
+                          "size": 6,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              64
+                            ],
+                            "width": 0.75
+                          }
+                        },
+                        "value": "Incident Complex",
+                        "label": "Incident Complex"
+                      }
+                    ],
+                    "fieldDelimiter": ",",
+                    "visualVariables": [
+                      {
+                        "type": "sizeInfo",
+                        "field": "IncidentSize",
+                        "minSize": 6,
+                        "maxSize": 18,
+                        "minDataValue": 1,
+                        "maxDataValue": 10000,
+                        "axis": "height",
+                        "legendOptions": {
+                          "title": "",
+                          "showLegend": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "layerType": "ArcGISFeatureLayer",
+              "itemId": "4181a117dc9e43db8598533e29972015",
+              "url": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Current/FeatureServer/0",
+              "popupInfo": {
+                "title": "Incidents",
+                "fieldInfos": [
+                  {
+                    "fieldName": "OBJECTID",
+                    "label": "OBJECTID",
+                    "isEditable": false,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SourceOID",
+                    "label": "SourceOID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ABCDMisc",
+                    "label": "ABCDMisc",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ADSPermissionState",
+                    "label": "ADSPermissionState",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ContainmentDateTime",
+                    "label": "ContainmentDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ControlDateTime",
+                    "label": "ControlDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "CreatedBySystem",
+                    "label": "CreatedBySystem",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentSize",
+                    "label": "IncidentSize",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DiscoveryAcres",
+                    "label": "DiscoveryAcres",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "DispatchCenterID",
+                    "label": "DispatchCenterID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "EstimatedCostToDate",
+                    "label": "EstimatedCostToDate",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FinalAcres",
+                    "label": "FinalAcres",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FinalFireReportApprovedByTitle",
+                    "label": "FinalFireReportApprovedByTitle",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FinalFireReportApprovedByUnit",
+                    "label": "FinalFireReportApprovedByUnit",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FinalFireReportApprovedDate",
+                    "label": "FinalFireReportApprovedDate",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireBehaviorGeneral",
+                    "label": "FireBehaviorGeneral",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireBehaviorGeneral1",
+                    "label": "FireBehaviorGeneral1",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireBehaviorGeneral2",
+                    "label": "FireBehaviorGeneral2",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireBehaviorGeneral3",
+                    "label": "FireBehaviorGeneral3",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireCause",
+                    "label": "FireCause",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireCauseGeneral",
+                    "label": "FireCauseGeneral",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireCauseSpecific",
+                    "label": "FireCauseSpecific",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireCode",
+                    "label": "FireCode",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireDepartmentID",
+                    "label": "FireDepartmentID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireDiscoveryDateTime",
+                    "label": "FireDiscoveryDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireMgmtComplexity",
+                    "label": "FireMgmtComplexity",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireOutDateTime",
+                    "label": "FireOutDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireStrategyConfinePercent",
+                    "label": "FireStrategyConfinePercent",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireStrategyFullSuppPercent",
+                    "label": "FireStrategyFullSuppPercent",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireStrategyMonitorPercent",
+                    "label": "FireStrategyMonitorPercent",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FireStrategyPointZonePercent",
+                    "label": "FireStrategyPointZonePercent",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FSJobCode",
+                    "label": "FSJobCode",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "FSOverrideCode",
+                    "label": "FSOverrideCode",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "GACC",
+                    "label": "GACC",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ICS209ReportDateTime",
+                    "label": "ICS209ReportDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ICS209ReportForTimePeriodFrom",
+                    "label": "ICS209ReportForTimePeriodFrom",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ICS209ReportForTimePeriodTo",
+                    "label": "ICS209ReportForTimePeriodTo",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ICS209ReportStatus",
+                    "label": "ICS209ReportStatus",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentManagementOrganization",
+                    "label": "IncidentManagementOrganization",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentName",
+                    "label": "IncidentName",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentShortDescription",
+                    "label": "IncidentShortDescription",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentTypeCategory",
+                    "label": "IncidentTypeCategory",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentTypeKind",
+                    "label": "IncidentTypeKind",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "InitialLatitude",
+                    "label": "InitialLatitude",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "InitialLongitude",
+                    "label": "InitialLongitude",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "InitialResponseAcres",
+                    "label": "InitialResponseAcres",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "InitialResponseDateTime",
+                    "label": "InitialResponseDateTime",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IrwinID",
+                    "label": "IrwinID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsFireCauseInvestigated",
+                    "label": "IsFireCauseInvestigated",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsFireCodeRequested",
+                    "label": "IsFireCodeRequested",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsFSAssisted",
+                    "label": "IsFSAssisted",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsMultiJurisdictional",
+                    "label": "IsMultiJurisdictional",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsReimbursable",
+                    "label": "IsReimbursable",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsTrespass",
+                    "label": "IsTrespass",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsUnifiedCommand",
+                    "label": "IsUnifiedCommand",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "LocalIncidentIdentifier",
+                    "label": "LocalIncidentIdentifier",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ModifiedBySystem",
+                    "label": "ModifiedBySystem",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "PercentContained",
+                    "label": "PercentContained",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "PercentPerimeterToBeContained",
+                    "label": "PercentPerimeterToBeContained",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOCity",
+                    "label": "POOCity",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOCounty",
+                    "label": "POOCounty",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POODispatchCenterID",
+                    "label": "POODispatchCenterID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOFips",
+                    "label": "POOFips",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOJurisdictionalAgency",
+                    "label": "POOJurisdictionalAgency",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOJurisdictionalUnit",
+                    "label": "POOJurisdictionalUnit",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOJurisdictionalUnitParentUnit",
+                    "label": "POOJurisdictionalUnitParentUnit",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLandownerCategory",
+                    "label": "POOLandownerCategory",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLandownerKind",
+                    "label": "POOLandownerKind",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescPrincipalMeridian",
+                    "label": "POOLegalDescPrincipalMeridian",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescQtr",
+                    "label": "POOLegalDescQtr",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescQtrQtr",
+                    "label": "POOLegalDescQtrQtr",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescRange",
+                    "label": "POOLegalDescRange",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescSection",
+                    "label": "POOLegalDescSection",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOLegalDescTownship",
+                    "label": "POOLegalDescTownship",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOPredictiveServiceAreaID",
+                    "label": "POOPredictiveServiceAreaID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOProtectingAgency",
+                    "label": "POOProtectingAgency",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOProtectingUnit",
+                    "label": "POOProtectingUnit",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "POOState",
+                    "label": "POOState",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "PredominantFuelGroup",
+                    "label": "PredominantFuelGroup",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "PredominantFuelModel",
+                    "label": "PredominantFuelModel",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "PrimaryFuelModel",
+                    "label": "PrimaryFuelModel",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SecondaryFuelModel",
+                    "label": "SecondaryFuelModel",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "TotalIncidentPersonnel",
+                    "label": "TotalIncidentPersonnel",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "UniqueFireIdentifier",
+                    "label": "UniqueFireIdentifier",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "WFDSSDecisionStatus",
+                    "label": "WFDSSDecisionStatus",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "EstimatedFinalCost",
+                    "label": "EstimatedFinalCost",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "OrganizationalAssessment",
+                    "label": "OrganizationalAssessment",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "StrategicDecisionPublishDate",
+                    "label": "StrategicDecisionPublishDate",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "CreatedOnDateTime_dt",
+                    "label": "CreatedOnDateTime_dt",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ModifiedOnDateTime_dt",
+                    "label": "ModifiedOnDateTime_dt",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "ActiveFireCandidate",
+                    "label": "ActiveFireCandidate",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IsCpxChild",
+                    "label": "IsCpxChild",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "CpxName",
+                    "label": "CpxName",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "CpxID",
+                    "label": "CpxID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "SourceGlobalID",
+                    "label": "SourceGlobalID",
+                    "isEditable": true,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "GlobalID",
+                    "label": "GlobalID",
+                    "isEditable": false,
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "IncidentComplexityLevel",
+                    "label": "IncidentComplexityLevel",
+                    "isEditable": true,
+                    "visible": true
+                  }
+                ],
+                "description": null,
+                "showAttachments": true,
+                "mediaInfos": []
+              }
+            }
+          ],
+          "baseMap": {
+            "baseMapLayers": [
+              {
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "resourceInfo": {
+                  "currentVersion": 10.3,
+                  "mapName": "Layers",
+                  "supportsDynamicLayers": false,
+                  "layers": [
+                    {
+                      "id": 0,
+                      "name": "Citations",
+                      "parentLayerId": -1,
+                      "defaultVisibility": false,
+                      "subLayerIds": null,
+                      "minScale": 0,
+                      "maxScale": 0
+                    }
+                  ],
+                  "tables": [],
+                  "spatialReference": {
+                    "wkid": 102100,
+                    "latestWkid": 3857
+                  },
+                  "singleFusedMapCache": true,
+                  "tileInfo": {
+                    "rows": 256,
+                    "cols": 256,
+                    "dpi": 96,
+                    "format": "JPEG",
+                    "compressionQuality": 90,
+                    "origin": {
+                      "x": -20037508.342787,
+                      "y": 20037508.342787
+                    },
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    },
+                    "lods": [
+                      {
+                        "level": 0,
+                        "resolution": 156543.03392800014,
+                        "scale": 591657527.591555
+                      },
+                      {
+                        "level": 1,
+                        "resolution": 78271.51696399994,
+                        "scale": 295828763.795777
+                      },
+                      {
+                        "level": 2,
+                        "resolution": 39135.75848200009,
+                        "scale": 147914381.897889
+                      },
+                      {
+                        "level": 3,
+                        "resolution": 19567.87924099992,
+                        "scale": 73957190.948944
+                      },
+                      {
+                        "level": 4,
+                        "resolution": 9783.93962049996,
+                        "scale": 36978595.474472
+                      },
+                      {
+                        "level": 5,
+                        "resolution": 4891.96981024998,
+                        "scale": 18489297.737236
+                      },
+                      {
+                        "level": 6,
+                        "resolution": 2445.98490512499,
+                        "scale": 9244648.868618
+                      },
+                      {
+                        "level": 7,
+                        "resolution": 1222.992452562495,
+                        "scale": 4622324.434309
+                      },
+                      {
+                        "level": 8,
+                        "resolution": 611.4962262813797,
+                        "scale": 2311162.217155
+                      },
+                      {
+                        "level": 9,
+                        "resolution": 305.74811314055756,
+                        "scale": 1155581.108577
+                      },
+                      {
+                        "level": 10,
+                        "resolution": 152.87405657041106,
+                        "scale": 577790.554289
+                      },
+                      {
+                        "level": 11,
+                        "resolution": 76.43702828507324,
+                        "scale": 288895.277144
+                      },
+                      {
+                        "level": 12,
+                        "resolution": 38.21851414253662,
+                        "scale": 144447.638572
+                      },
+                      {
+                        "level": 13,
+                        "resolution": 19.10925707126831,
+                        "scale": 72223.819286
+                      },
+                      {
+                        "level": 14,
+                        "resolution": 9.554628535634155,
+                        "scale": 36111.909643
+                      },
+                      {
+                        "level": 15,
+                        "resolution": 4.77731426794937,
+                        "scale": 18055.954822
+                      },
+                      {
+                        "level": 16,
+                        "resolution": 2.388657133974685,
+                        "scale": 9027.977411
+                      },
+                      {
+                        "level": 17,
+                        "resolution": 1.1943285668550503,
+                        "scale": 4513.988705
+                      },
+                      {
+                        "level": 18,
+                        "resolution": 0.5971642835598172,
+                        "scale": 2256.994353
+                      },
+                      {
+                        "level": 19,
+                        "resolution": 0.29858214164761665,
+                        "scale": 1128.497176
+                      },
+                      {
+                        "level": 20,
+                        "resolution": 0.14929107082380833,
+                        "scale": 564.248588
+                      },
+                      {
+                        "level": 21,
+                        "resolution": 0.07464553541190416,
+                        "scale": 282.124294
+                      },
+                      {
+                        "level": 22,
+                        "resolution": 0.03732276770595208,
+                        "scale": 141.062147
+                      },
+                      {
+                        "level": 23,
+                        "resolution": 0.01866138385297604,
+                        "scale": 70.5310735
+                      }
+                    ]
+                  },
+                  "initialExtent": {
+                    "xmin": -28848255.049479112,
+                    "ymin": -2077452.082122866,
+                    "xmax": 28848255.049479112,
+                    "ymax": 16430757.376790084,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "fullExtent": {
+                    "xmin": -20037507.067161843,
+                    "ymin": -19971868.880408604,
+                    "xmax": 20037507.067161843,
+                    "ymax": 19971868.88040863,
+                    "spatialReference": {
+                      "wkid": 102100,
+                      "latestWkid": 3857
+                    }
+                  },
+                  "minScale": 591657527.591555,
+                  "maxScale": 70.5310735,
+                  "units": "esriMeters",
+                  "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+                  "capabilities": "Map,Tilemap,Query,Data",
+                  "supportedQueryFormats": "JSON, AMF",
+                  "exportTilesAllowed": false,
+                  "maxRecordCount": 100,
+                  "maxImageHeight": 4096,
+                  "maxImageWidth": 4096,
+                  "supportedExtensions": "KmlServer"
+                }
+              }
+            ],
+            "title": "Topographic"
+          },
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          },
+          "version": "2.10",
+          "authoringApp": "ArcGISPythonAPI",
+          "authoringAppVersion": "2.3.1"
+        },
+        "_webscene": {},
+        "hide_mode_switch": true,
+        "layout": "IPY_MODEL_f33ab0b61c1645f28429c79e00e26ede"
+      }
+    }
+  }
+}
+</script>
+<script type="application/vnd.jupyter.widget-view+json">
+{"version_major": 2, "version_minor": 0, "model_id": "ece3cdc2cc814ef58fa8cb03eeaedb4d"}
+</script>
+
+</body>
+</html>
